@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KIWI PDF Reader: قراءة ملفات PDF وتحريرها وتحويلها بالعربية</title>
+  <meta name="description" content="KIWI لويندوز: قارئ PDF خفيف ومجاني بالعربية والإنجليزية. وقريبًا KIWI برو: تظليل وملاحظات و35 أداة للتحرير والتحويل والتوقيع والحماية دون إنترنت.">
+  <meta name="theme-color" content="#F7EFC8">
+  <link rel="canonical" href="https://mohamedalfarrag.github.io/kiwi/">
+  <link rel="alternate" hreflang="ar" href="https://mohamedalfarrag.github.io/kiwi/?lang=ar">
+  <link rel="alternate" hreflang="en" href="https://mohamedalfarrag.github.io/kiwi/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://mohamedalfarrag.github.io/kiwi/">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <meta property="og:title" content="KIWI Pro · KIWI برو">
+  <meta property="og:description" content="اقرأ ملفات PDF وحرّرها وحوّلها بالعربية والإنجليزية، على جهازك ودون إنترنت. Read, edit and convert PDFs in Arabic and English, offline on your own computer.">
+  <meta property="og:image" content="https://mohamedalfarrag.github.io/kiwi/assets/img/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="KIWI PDF Reader">
+  <meta property="og:url" content="https://mohamedalfarrag.github.io/kiwi/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.remove('no-js');</script>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <!-- Brand elements: the seed and the sun (the cream heart of the kiwi) -->
+  <svg class="defs" aria-hidden="true" focusable="false">
+    <defs>
+      <path id="sd" d="M107.46,54.35c-.43-2.08-2.28-3.23-4.28-3.28h0c-2,.05-3.84,1.2-4.27,3.28-.79,3.79,1.05,8.2,4.27,10.26h0C106.41,62.55,108.25,58.14,107.46,54.35Z"/>
+      <symbol id="seed" viewBox="98.4 50.9 9.6 13.8"><use href="#sd"/></symbol>
+      <symbol id="seeds8" viewBox="55.18 50.31 96 96">
+        <use href="#sd"/><use href="#sd" transform="rotate(45 103.18 98.31)"/><use href="#sd" transform="rotate(90 103.18 98.31)"/><use href="#sd" transform="rotate(135 103.18 98.31)"/>
+        <use href="#sd" transform="rotate(180 103.18 98.31)"/><use href="#sd" transform="rotate(225 103.18 98.31)"/><use href="#sd" transform="rotate(270 103.18 98.31)"/><use href="#sd" transform="rotate(315 103.18 98.31)"/>
+      </symbol>
+      <symbol id="seeds16" viewBox="55.18 50.31 96 96">
+        <use href="#seeds8" x="55.18" y="50.31" width="96" height="96"/>
+        <g transform="rotate(22.5 103.18 98.31) translate(103.18 98.31) scale(.8) translate(-103.18 -98.31)"><use href="#seeds8" x="55.18" y="50.31" width="96" height="96"/></g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#top" aria-label="KIWI PDF Reader"><img src="assets/img/kiwi-logo.svg" alt="KIWI PDF Reader" width="150" height="60"></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#tools" data-t="navTools">الأدوات</a>
+        <a href="#features" data-t="navFeatures">القراءة</a>
+        <a href="#editions" data-t="navEditions">النسخ</a>
+        <a href="#install" data-t="navInstall">التثبيت</a>
+        <a href="#faq" data-t="navFaq">الأسئلة</a>
+        <a href="brand.html" data-t="navBrand">الهوية</a>
+      </nav>
+      <button class="lang" id="lang" type="button" lang="en">English</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <svg class="seed-drift s1"><use href="#seed"/></svg>
+        <svg class="seed-drift s2"><use href="#seed"/></svg>
+        <svg class="seed-drift s3"><use href="#seed"/></svg>
+        <svg class="seed-drift s4"><use href="#seed"/></svg>
+      </div>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="pill"><span class="pill-dot"></span><span data-t="eyebrow">KIWI برو قريبًا · لويندوز</span></p>
+          <h1 data-h="heroTitle">اقرأ PDF وحرّره وحوّله <mark class="hl">بالعربية</mark> والإنجليزية</h1>
+          <p class="lead" data-t="heroLead">KIWI برو قارئ PDF كامل ومعه 35 أداة: تحرير النص، والتوقيع، والدمج، والتحويل من Word وExcel وPowerPoint وإليها، والحماية، والتعرف على النص. كل ذلك على جهازك دون إنترنت، وكل أداة تحفظ نتيجتها في ملف جديد.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="https://github.com/mohamedalfarrag/kiwi/releases/download/lite-v1.0.2/KIWI-Lite-Setup-1.0.2.exe">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-t="ctaDownload">حمّل الخفيفة مجانًا</span>
+            </a>
+            <a class="btn btn-ghost" href="#tools" data-t="ctaTools">شاهد أدوات برو</a>
+          </div>
+          <ul class="facts">
+            <li><strong>35</strong><span data-t="factTools">أداة لملفات PDF</span></li>
+            <li><strong>0</strong><span data-t="factAds">إعلانات أو حسابات</span></li>
+            <li><strong dir="ltr">10 · 11</strong><span data-t="factWin">ويندوز 64 بت</span></li>
+          </ul>
+        </div>
+
+        <div class="stage">
+          <div class="slice" aria-hidden="true">
+            <span class="slice-rind"></span>
+            <span class="slice-flesh"></span>
+            <svg class="slice-seeds"><use href="#seeds8"/></svg>
+            <span class="slice-sun"></span>
+          </div>
+          <figure class="shot">
+            <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KIWI Pro</span></div>
+            <img data-shot="pro" src="assets/img/pro-ar.webp" width="1585" height="963" alt="صفحة الأدوات في KIWI برو: التحرير والتوقيع والصفحات والتحويل" fetchpriority="high">
+          </figure>
+          <div class="sticky" aria-hidden="true">
+            <b data-t="noteHead">تم الدمج · 3 ملفات</b>
+            <span data-t="noteBody">الكتاب الكامل جاهز، وملفاتك الأصلية كما هي.</span>
+          </div>
+          <div class="swatches" aria-hidden="true">
+            <i style="--c:#FFE24D"></i><i style="--c:#9FC651"></i><i style="--c:#FF8CB4"></i><i style="--c:#78BEFF"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span data-t="mq1">تحرير النص العربي</span><svg><use href="#seed"/></svg>
+        <span data-t="mq2">35 أداة</span><svg><use href="#seed"/></svg>
+        <span data-t="mq3">من Word وإليه</span><svg><use href="#seed"/></svg>
+        <span data-t="mq4">تظليل وملاحظات</span><svg><use href="#seed"/></svg>
+        <span data-t="mq5">يعمل دون إنترنت</span><svg><use href="#seed"/></svg>
+        <span data-t="mq6">ملفاتك على جهازك</span><svg><use href="#seed"/></svg>
+        <span data-t="mq1">تحرير النص العربي</span><svg><use href="#seed"/></svg>
+        <span data-t="mq2">35 أداة</span><svg><use href="#seed"/></svg>
+        <span data-t="mq3">من Word وإليه</span><svg><use href="#seed"/></svg>
+        <span data-t="mq4">تظليل وملاحظات</span><svg><use href="#seed"/></svg>
+        <span data-t="mq5">يعمل دون إنترنت</span><svg><use href="#seed"/></svg>
+        <span data-t="mq6">ملفاتك على جهازك</span><svg><use href="#seed"/></svg>
+      </div>
+    </div>
+
+    <!-- Tools -->
+    <section class="tools" id="tools">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker"><svg><use href="#seed"/></svg><span data-t="k1">٠١ · الأدوات</span></p>
+          <h2 data-t="toTitle">35 أداة في KIWI برو</h2>
+          <p class="sub" data-t="toSub">اضغط زر «الأدوات» أو Ctrl+T، واختر ما تريد. ملفك الأصلي لا يتغيّر، والنتيجة ملف جديد تحفظه حيث تشاء.</p>
+        </header>
+
+        <article class="show reveal">
+          <div class="show-copy">
+            <h3 data-t="shT">عدّل النص العربي في مكانه</h3>
+            <p data-t="shD">انقر على الفقرة واكتب. يقرأ KIWI اتجاه النص وخطه وحجمه ولونه، ويكتب من اليمين لليسار كما ينبغي.</p>
+            <ul>
+              <li data-t="sh1">غيّر الخط والحجم واللون والمحاذاة</li>
+              <li data-t="sh2">أضف صورًا وأشكالًا وتوقيعك</li>
+              <li data-t="sh3">تراجع وأعد كما تشاء قبل الحفظ</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KIWI Pro</span></div>
+            <img data-shot="edit" src="assets/img/pro-edit-ar.webp" width="1585" height="963" loading="lazy" alt="تحرير فقرة عربية داخل ملف PDF في KIWI برو">
+          </figure>
+        </article>
+
+        <div class="sets">
+          <article class="set reveal">
+            <header><span class="set-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg></span><h3 data-t="gEdit">التحرير والتوقيع</h3><small>6</small></header>
+            <ul>
+              <li><b data-t="t_edit">تحرير النص والصور</b><span data-t="d_edit">غيّر كلمات الصفحة نفسها، واستبدل الصور أو احذفها، وأضف نصوصًا وأشكالًا ورسمًا بالقلم.</span></li>
+              <li><b data-t="t_sign">التوقيع</b><span data-t="d_sign">ارسم توقيعك أو اكتبه أو أدرج صورته، ثم ضعه حيث تريد.</span></li>
+              <li><b data-t="t_forms">تعبئة النماذج</b><span data-t="d_forms">املأ حقول النماذج واختياراتها، بالعربية أيضًا.</span></li>
+              <li><b data-t="t_watermark">العلامة المائية</b><span data-t="d_watermark">نص أو صورة على الصفحات التي تختارها.</span></li>
+              <li><b data-t="t_numbers">ترقيم الصفحات</b><span data-t="d_numbers">في المكان الذي تختاره من الصفحة.</span></li>
+              <li><b data-t="t_header">الرأس والتذييل</b><span data-t="d_header">عنوان أو تاريخ أو رقم أو اسم الملف في كل صفحة.</span></li>
+            </ul>
+          </article>
+          <article class="set reveal">
+            <header><span class="set-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="7" height="9" rx="1.5"/><rect x="13.5" y="11" width="7" height="9" rx="1.5"/><path d="M14 6.5h4.5V9M10 17.5H5.5V15"/></svg></span><h3 data-t="gPages">الصفحات</h3><small>8</small></header>
+            <ul>
+              <li><b data-t="t_merge">دمج الملفات</b><span data-t="d_merge">عدة ملفات أو كتب في ملف واحد، بالترتيب الذي تريده.</span></li>
+              <li><b data-t="t_organize">ترتيب الصفحات</b><span data-t="d_organize">اسحب الصفحات لترتيبها، ودوّرها، وأدرج غيرها.</span></li>
+              <li><b data-t="t_split">تقسيم الملف</b><span data-t="d_split">بعدد الصفحات، أو بنطاقات تحددها، أو بفصول الفهرس.</span></li>
+              <li><b data-t="t_delete">حذف صفحات</b><span data-t="d_delete">احذف ما لا تحتاجه.</span></li>
+              <li><b data-t="t_extract">استخراج صفحات</b><span data-t="d_extract">احفظ الصفحات المختارة في ملف جديد.</span></li>
+              <li><b data-t="t_rotate">تدوير الصفحات</b><span data-t="d_rotate">كلها أو بعضها.</span></li>
+              <li><b data-t="t_crop">اقتصاص الهوامش</b><span data-t="d_crop">أخفِ الهوامش الواسعة لقراءة أوضح.</span></li>
+              <li><b data-t="t_layout">عدة صفحات في الورقة</b><span data-t="d_layout">صفحتان أو 4 أو 6 أو 9 في كل ورقة.</span></li>
+            </ul>
+          </article>
+          <article class="set reveal">
+            <header><span class="set-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.5h8l4 4v5M14 3.5v4h4M6 3.5v17h5"/><path d="M13 17.5h8M18 14.5l3 3-3 3"/></svg></span><h3 data-t="gFrom">التحويل من PDF</h3><small>6</small></header>
+            <ul>
+              <li><b data-t="t_word">إلى Word</b><span data-t="d_word">مستند قابل للتحرير بفقراته وجداوله وصوره.</span></li>
+              <li><b data-t="t_excel">إلى Excel</b><span data-t="d_excel">انقل الجداول إلى خلايا تعمل عليها.</span></li>
+              <li><b data-t="t_powerpoint">إلى PowerPoint</b><span data-t="d_powerpoint">شريحة لكل صفحة: قابلة للتحرير، أو صورة مطابقة.</span></li>
+              <li><b data-t="t_images">إلى صور</b><span data-t="d_images">كل صفحة بصيغة JPG أو PNG بدقة تصل إلى 300 نقطة في البوصة.</span></li>
+              <li><b data-t="t_text">إلى نص</b><span data-t="d_text">الكلمات وحدها، بترتيب القراءة.</span></li>
+              <li><b data-t="t_pictures">استخراج الصور</b><span data-t="d_pictures">الصور الموجودة داخل الملف.</span></li>
+            </ul>
+          </article>
+          <article class="set reveal">
+            <header><span class="set-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.5h8l4 4v5M14 3.5v4h4M6 3.5v17h5"/><path d="M21 17.5h-8M16 14.5l-3 3 3 3"/></svg></span><h3 data-t="gTo">التحويل إلى PDF</h3><small>6</small></header>
+            <ul>
+              <li><b data-t="t_fromword">من Word</b><span data-t="d_fromword">DOCX، ومع Microsoft Office أيضًا DOC وRTF وODT.</span></li>
+              <li><b data-t="t_fromexcel">من Excel</b><span data-t="d_fromexcel">XLSX وCSV، ومع Microsoft Office أيضًا XLS وODS.</span></li>
+              <li><b data-t="t_frompowerpoint">من PowerPoint</b><span data-t="d_frompowerpoint">PPTX، ومع Microsoft Office أيضًا PPT وODP.</span></li>
+              <li><b data-t="t_fromimages">من الصور</b><span data-t="d_fromimages">اجمع الصور أو المسح الضوئي في ملف واحد.</span></li>
+              <li><b data-t="t_fromhtml">من صفحة ويب محفوظة</b><span data-t="d_fromhtml">ملفات HTML الموجودة على جهازك.</span></li>
+              <li><b data-t="t_fromtext">من ملف نصي</b><span data-t="d_fromtext">نصوص عربية أو إنجليزية.</span></li>
+            </ul>
+          </article>
+          <article class="set reveal">
+            <header><span class="set-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2.5"/></svg></span><h3 data-t="gSafe">الحماية</h3><small>3</small></header>
+            <ul>
+              <li><b data-t="t_protect">كلمة مرور</b><span data-t="d_protect">تشفير AES-256، مع تحديد ما يُسمح به من طباعة ونسخ وتعديل.</span></li>
+              <li><b data-t="t_unlock">إزالة كلمة المرور</b><span data-t="d_unlock">للملفات التي تعرف كلمة مرورها.</span></li>
+              <li><b data-t="t_redact">حجب المعلومات</b><span data-t="d_redact">ما تحجبه يُحذف فعلًا من الملف الجديد، ولا يُغطّى فقط.</span></li>
+            </ul>
+            <p class="set-note" data-t="safeNote">لا تحتاج إلى رفع عقودك وأوراقك الخاصة إلى أي موقع: كل أداة هنا تعمل على جهازك.</p>
+          </article>
+          <article class="set reveal">
+            <header><span class="set-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M8.5 11l2 2 3.5-4"/></svg></span><h3 data-t="gMore">التحسين والفحص</h3><small>6</small></header>
+            <ul>
+              <li><b data-t="t_compress">ضغط الملف</b><span data-t="d_compress">حجم أصغر للبريد أو التخزين.</span></li>
+              <li><b data-t="t_ocr">التعرف على النص (OCR)</b><span data-t="d_ocr">اجعل الصفحات المصوّرة قابلة للبحث والنسخ، بالعربية والإنجليزية.</span></li>
+              <li><b data-t="t_compare">مقارنة ملفين</b><span data-t="d_compare">اعرف الكلمات والمواضع التي تغيّرت.</span></li>
+              <li><b data-t="t_repair">إصلاح الملف</b><span data-t="d_repair">أعد بناء ملف تالف واحفظ ما يمكن قراءته منه.</span></li>
+              <li><b data-t="t_flatten">تثبيت المحتوى</b><span data-t="d_flatten">اجعل النماذج والملاحظات جزءًا ثابتًا من الصفحة.</span></li>
+              <li><b data-t="t_properties">خصائص المستند</b><span data-t="d_properties">عدّل العنوان والمؤلف أو امسحهما.</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker"><svg><use href="#seed"/></svg><span data-t="k2r">٠٢ · القراءة والمذاكرة</span></p>
+          <h2 data-t="featTitle">وقارئ مريح لكل يوم</h2>
+          <p class="sub" data-t="featSub">لمن يقرأ الكتب والمستندات الطويلة، وللطلاب. كل ما هنا في برو، وتجد ما في كل نسخة في قسم النسخ.</p>
+        </header>
+
+        <div class="bento">
+          <article class="tile tile-hl reveal">
+            <div class="tile-copy">
+              <h3 data-t="f1t">تظليل وملاحظات</h3>
+              <p data-t="f1d">ظلّل بأربعة ألوان، وأضف ملاحظة على النص أو في أي موضع من الصفحة. وتجد ملاحظاتك مرقّمة في قائمة جانبية.</p>
+            </div>
+            <div class="paper" aria-hidden="true">
+              <span class="ln"></span>
+              <span class="ln"><em style="--c:#FFE24D;--w:72%"></em></span>
+              <span class="ln short"></span>
+              <span class="ln"><em style="--c:#9FC651;--w:88%"></em></span>
+              <span class="ln"><em style="--c:#FF8CB4;--w:46%"></em></span>
+              <span class="ln short"></span>
+              <span class="ln"><em style="--c:#78BEFF;--w:64%"></em></span>
+              <span class="pin">2</span>
+            </div>
+          </article>
+
+          <article class="tile tile-file reveal">
+            <img src="assets/img/file-pdf.png" alt="" width="112" height="112">
+            <h3 data-t="f2t">محفوظة داخل الملف</h3>
+            <p data-t="f2d">يحفظ KIWI التظليل والملاحظات بصيغة التعليقات القياسية، فتظهر أيضًا في Acrobat و Edge و Chrome.</p>
+          </article>
+
+          <article class="tile tile-ar reveal">
+            <div class="glyphs" aria-hidden="true"><span lang="ar">ع</span><svg viewBox="0 0 40 20"><path d="M4 7h30l-5-5M36 13H6l5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span lang="en">A</span></div>
+            <h3 data-t="f3t">عربي أصيل</h3>
+            <p data-t="f3d">واجهة عربية من اليمين لليسار وأخرى إنجليزية، وتحديد النص العربي ونسخه بدقة، وعرض الكتب العربية بصفحتين من اليمين.</p>
+          </article>
+
+          <article class="tile tile-read reveal">
+            <div class="pages" aria-hidden="true"><i class="p-white"></i><i class="p-cream"></i><i class="p-night"></i></div>
+            <h3 data-t="f4t">قراءة مريحة</h3>
+            <p data-t="f4d">عرض صفحتين مثل الكتاب، ووضع القراءة بملء الشاشة، ولون ورق كريمي أو ليلي، ومظهر فاتح أو داكن.</p>
+          </article>
+
+          <article class="tile tile-nav reveal">
+            <div class="tabs" aria-hidden="true"><i class="on">book.pdf</i><i>notes.pdf</i><i>+</i></div>
+            <h3 data-t="f5t">تنقّل سريع</h3>
+            <p data-t="f5d">تبويبات لعدة ملفات، والفهرس ومصغّرات الصفحات والعلامات المرجعية، ويفتح كل ملف من آخر صفحة قرأتها.</p>
+          </article>
+
+          <article class="tile tile-free reveal">
+            <div class="tile-copy">
+              <h3 data-t="f6t">ملفاتك تبقى عندك</h3>
+              <p data-t="f6d">يعمل KIWI دون إنترنت، بلا حساب ولا إعلانات، ولا يرسل ملفاتك إلى أي مكان. حتى التعرف على النص والتحويل يتمّان على جهازك.</p>
+            </div>
+            <div class="sun-badge" aria-hidden="true">
+              <svg class="spin"><use href="#seeds8"/></svg>
+              <span data-t="f6b">محلي</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editions -->
+    <section class="editions" id="editions">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker"><svg><use href="#seed"/></svg><span data-t="k2">٠٣ · النسخ</span></p>
+          <h2 data-t="edTitle">اختر النسخة المناسبة لك</h2>
+          <p class="sub" data-t="edSub">وكلما زادت البذور زادت المزايا: برو هي النسخة الرئيسية، والقارئ والخفيفة أخفّ منها. والخفيفة متاحة للتحميل الآن.</p>
+        </header>
+        <div class="eds">
+          <article class="ed reveal">
+            <svg class="ed-slice" viewBox="55.18 50.31 96 96" aria-hidden="true">
+              <circle class="ed-flesh" cx="103.18" cy="98.31" r="47"/>
+              <circle class="ed-sun" cx="103.18" cy="98.31" r="22"/>
+              <use href="#sd"/><use href="#sd" transform="rotate(180 103.18 98.31)"/>
+            </svg>
+            <h3>KIWI <span data-t="eLite">الخفيفة</span> <small>1.0.2</small></h3>
+            <p data-t="eLiteFor">لفتح ملفات PDF وعرضها بأبسط شكل.</p>
+            <p class="price is-free"><b data-t="priceFree">مجانية</b></p>
+            <ul>
+              <li data-t="eLite1">العرض والتكبير والتنقل</li>
+              <li data-t="eLite2">اختصارات لوحة المفاتيح</li>
+              <li data-t="eAll">واجهة عربية وإنجليزية</li>
+            </ul>
+            <a class="btn btn-ghost" href="https://github.com/mohamedalfarrag/kiwi/releases/download/lite-v1.0.2/KIWI-Lite-Setup-1.0.2.exe" data-t="getLite">حمّل مجانًا</a>
+          </article>
+          <article class="ed reveal">
+            <svg class="ed-slice" viewBox="55.18 50.31 96 96" aria-hidden="true">
+              <circle class="ed-flesh" cx="103.18" cy="98.31" r="47"/>
+              <circle class="ed-sun" cx="103.18" cy="98.31" r="22"/>
+              <use href="#sd"/><use href="#sd" transform="rotate(90 103.18 98.31)"/><use href="#sd" transform="rotate(180 103.18 98.31)"/><use href="#sd" transform="rotate(270 103.18 98.31)"/>
+            </svg>
+            <h3>KIWI <span data-t="eReader">القارئ</span> </h3>
+            <p data-t="eReaderFor">لمن يقرأ الكتب والمستندات الطويلة يوميًا.</p>
+            <p class="price"><b data-t="priceSoon">خطة الأسعار تُعلن لاحقًا</b></p>
+            <ul>
+              <li data-t="eReader1">كل ما في الخفيفة</li>
+              <li data-t="eReader2">نسخ النص والروابط والتبويبات</li>
+              <li data-t="eReader3">عرض الكتاب ووضع القراءة والمظاهر</li>
+              <li data-t="eReader4">الفهرس والمصغّرات والعلامات</li>
+            </ul>
+            <span class="btn btn-ghost is-soon" data-t="soon">قريبًا</span>
+          </article>
+          <article class="ed ed-main reveal">
+            <span class="badge" data-t="main">الرئيسية</span>
+            <svg class="ed-slice" viewBox="55.18 50.31 96 96" aria-hidden="true">
+              <circle class="ed-flesh" cx="103.18" cy="98.31" r="47"/>
+              <circle class="ed-sun" cx="103.18" cy="98.31" r="22"/>
+              <use href="#seeds16" x="55.18" y="50.31" width="96" height="96"/>
+            </svg>
+            <h3>KIWI <span data-t="ePro">برو</span> </h3>
+            <p data-t="eProFor">لكل أعمال PDF: القراءة والتحرير والتحويل.</p>
+            <p class="price"><b data-t="priceSoon">خطة الأسعار تُعلن لاحقًا</b></p>
+            <ul>
+              <li data-t="ePro1">كل ما في القارئ</li>
+              <li data-t="ePro2">تظليل وملاحظات تُحفظ داخل الملف</li>
+              <li data-t="ePro3">تحرير النص والصور والتوقيع والنماذج</li>
+              <li data-t="ePro4">التحويل من Word وExcel وPowerPoint وإليها</li>
+              <li data-t="ePro5">الدمج والتقسيم والضغط والحماية وOCR</li>
+            </ul>
+            <span class="btn btn-primary is-soon" data-t="soon">قريبًا</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install -->
+    <section class="install" id="install">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker"><svg><use href="#seed"/></svg><span data-t="k3">٠٤ · التثبيت</span></p>
+          <h2 data-t="inTitle">التثبيت في دقيقة</h2>
+        </header>
+        <ol class="steps">
+          <li class="reveal">
+            <span class="step-sun" aria-hidden="true"><svg><use href="#seeds8"/></svg><b>1</b></span>
+            <strong data-t="in1t">حمّل المثبّت</strong>
+            <span data-t="in1d">حمّل ملف KIWI الخفيفة ‎(.exe) من الزر أعلى الصفحة.</span>
+          </li>
+          <li class="reveal">
+            <span class="step-sun" aria-hidden="true"><svg><use href="#seeds8"/></svg><b>2</b></span>
+            <strong data-t="in2t">شغّله</strong>
+            <span data-t="in2d">المثبّت غير موقّع رقميًا بعد، فإن ظهر تحذير SmartScreen اضغط More info ثم Run anyway.</span>
+          </li>
+          <li class="reveal">
+            <span class="step-sun" aria-hidden="true"><svg><use href="#seeds8"/></svg><b>3</b></span>
+            <strong data-t="in3t">افتح ملفاتك</strong>
+            <span data-t="in3d">يسألك KIWI أول مرة إن كنت تريده برنامجك الافتراضي لملفات PDF، ولا يغيّر ذلك دون موافقتك.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Questions -->
+    <section class="faq" id="faq">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker"><svg><use href="#seed"/></svg><span data-t="k5">٠٥ · الأسئلة</span></p>
+          <h2 data-t="faqTitle">قبل أن تبدأ</h2>
+          <p class="sub" data-t="faqSub">ما يفعله KIWI، وما لا يفعله، بوضوح.</p>
+        </header>
+        <div class="qs">
+          <details class="reveal">
+            <summary data-t="q1">كم سعر KIWI؟</summary>
+            <p data-t="a1">النسخة الخفيفة مجانية ومتاحة الآن. والقارئ وبرو نسختان مدفوعتان لم تُطرحا بعد، وسنعلن الأسعار وموعد الطرح في هذه الصفحة.</p>
+          </details>
+          <details class="reveal">
+            <summary data-t="q2">هل تُرفع ملفاتي إلى الإنترنت؟</summary>
+            <p data-t="a2">لا. كل الأدوات تعمل على جهازك، ومنها التحويل والتعرف على النص، ويمكنك استخدامها والإنترنت مفصول.</p>
+          </details>
+          <details class="reveal">
+            <summary data-t="q3">ما دقة التحويل من PDF إلى Word وExcel وPowerPoint؟</summary>
+            <p data-t="a3">المستندات البسيطة تخرج بنتيجة جيدة. أما التصميمات المعقدة فقد تتحرك عناصرها، فراجع النتيجة. والصفحات المصوّرة تحتاج إلى التعرف على النص أولًا.</p>
+          </details>
+          <details class="reveal">
+            <summary data-t="q4">هل أحتاج إلى Microsoft Office؟</summary>
+            <p data-t="a4">لا، يحوّل KIWI ملفات DOCX وXLSX وCSV وPPTX بنفسه بتنسيق أبسط. وإن كان Office مثبتًا استخدمه KIWI للحصول على أقرب نتيجة إلى الأصل. أما الصيغ القديمة مثل DOC وXLS وPPT فتحتاج إلى Office.</p>
+          </details>
+          <details class="reveal">
+            <summary data-t="q5">ما حدود تحرير النص؟</summary>
+            <p data-t="a5">يستخدم KIWI الخطوط المثبتة على جهازك، فإن لم يجد الخط الأصلي اختار خطًا قريبًا منه. وإذا طال النص فلن يتحرك باقي الصفحة تلقائيًا. والنص العربي الذي تضيفه يظهر صحيحًا دائمًا، لكن نسخه من بعض البرامج الأخرى قد يعطي حروفًا منفصلة.</p>
+          </details>
+          <details class="reveal">
+            <summary data-t="q6">ما دقة التعرف على النص في الصفحات المصوّرة؟</summary>
+            <p data-t="a6">تُقرأ النصوص المطبوعة جيدًا حين يكون المسح واضحًا. وقد تقع أخطاء في الجداول والنصوص المختلطة اللغة، ولا يُدعم خط اليد.</p>
+          </details>
+          <details class="reveal">
+            <summary data-t="q7">هل التوقيع توقيع رقمي معتمد؟</summary>
+            <p data-t="a7">لا، يضع KIWI صورة توقيعك على الصفحة، وليس توقيعًا رقميًا بشهادة إلكترونية.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Help + brand -->
+    <section class="closing">
+      <div class="wrap closing-grid">
+        <article class="oss reveal">
+          <img src="assets/img/kiwi-mark.svg" alt="" width="86" height="87">
+          <div>
+            <h3 data-t="helpTitle">واجهتك مشكلة؟</h3>
+            <p data-t="helpText">اكتب لنا على GitHub ما حدث وإصدار ويندوز لديك، أو اقترح ميزة. الصفحة عامة، فلا ترفق مستندات خاصة.</p>
+            <a class="btn btn-cream" href="https://github.com/mohamedalfarrag/kiwi/issues" data-t="helpBtn">أبلغ عن مشكلة</a>
+          </div>
+        </article>
+        <a class="brand-card reveal" href="brand.html">
+          <span class="chips" aria-hidden="true"><i style="--c:#85603C"></i><i style="--c:#9FC651"></i><i style="--c:#BCD471"></i><i style="--c:#82A440"></i><i style="--c:#F7EFC8"></i><i style="--c:#1C1C1C"></i></span>
+          <h3 data-t="brandTitle">هوية KIWI البصرية</h3>
+          <p data-t="brandText">الشعار والألوان والخطوط والعناصر، وطريقة استخدامها في الأيقونات وملفات PDF وأسماء الملفات.</p>
+          <span class="arrow" data-t="brandBtn">افتح دليل الهوية</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <img src="assets/img/kiwi-logo-reversed.svg" alt="KIWI PDF Reader" width="140" height="56">
+      <p><span data-t="made">© 2026 محمد فراج. جميع الحقوق محفوظة</span> · <a href="license.txt" data-t="license">الترخيص</a> · <a href="brand.html" data-t="navBrand">الهوية</a></p>
+    </div>
+    <svg class="foot-seeds" aria-hidden="true"><use href="#seeds8"/></svg>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

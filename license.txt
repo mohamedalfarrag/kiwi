@@ -1,0 +1,39 @@
+﻿KIWI Lite - License
+Copyright (c) 2026 Mohamed Farrag. All rights reserved.
+
+KIWI Lite is free of charge. You may install and use it, for personal or work
+use, on any number of computers.
+
+You may not, without written permission from the copyright holder:
+- sell, rent, sublicense or redistribute the software, or offer it for
+  download elsewhere;
+- modify it, or make products based on it;
+- decompile, reverse engineer or extract its source code, except where the law
+  gives you that right and it cannot be waived;
+- use the KIWI name or logo.
+
+The software is provided "as is", without warranty of any kind. To the extent
+the law allows, the copyright holder is not liable for any damage or loss of
+data that results from using it. Keep copies of your important files.
+
+Third-party components (Electron, Chromium, PDF.js, the Poppins and Tajawal
+fonts and others) remain under their own licenses, which come with the
+software. Nothing here limits the rights those licenses give you.
+
+------------------------------------------------------------------------------
+
+KIWI الخفيفة - الترخيص
+حقوق النشر © 2026 محمد فراج. جميع الحقوق محفوظة.
+
+KIWI الخفيفة مجانية. يحق لك تثبيتها واستخدامها، للاستخدام الشخصي أو العملي،
+على أي عدد من الأجهزة.
+
+لا يجوز دون إذن كتابي من صاحب الحقوق: بيع البرنامج أو تأجيره أو إعادة توزيعه أو
+عرضه للتحميل في مكان آخر، أو تعديله أو بناء منتجات منه، أو فك شفرته أو استخراج
+كوده المصدري إلا حيث يمنحك القانون هذا الحق، أو استخدام اسم KIWI أو شعاره.
+
+يُقدَّم البرنامج «كما هو» دون أي ضمان، ولا يتحمل صاحب الحقوق، بالقدر الذي يسمح به
+القانون، أي ضرر أو فقد للبيانات ينتج عن استخدامه.
+
+تبقى مكونات الجهات الأخرى (Electron وChromium وPDF.js وخطا Poppins وTajawal
+وغيرها) تحت تراخيصها المرفقة مع البرنامج، ولا يحدّ هذا الترخيص مما تمنحك إياه.
